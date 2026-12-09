@@ -242,4 +242,4 @@ Awards:
 
 ## Mon profil
 
-Diplômé de CentraleSupélec et de l'EPFL en Robotique et Contrôle et fort d'expériences de recherche à Stanford University et à l'EPFL. Après deux ans à accompagner des PME souhaitant explorer des sujets d'IA appliquée et de Robotique, je suis maintenant ML Engineer en robotique à HuggingFace 🤗🤖
+Diplômé de CentraleSupélec et de l'EPFL en Robotique et Contrôle et fort d'expériences de recherche à [Stanford University](/fr/projets-recherche/stanford-robotics/) et à [l'EPFL](/fr/projets-recherche/insulated/). Après deux ans à [accompagner des PME](/fr/projects/) souhaitant explorer des sujets d'IA appliquée et de Robotique, je suis maintenant ML Engineer en robotique à [HuggingFace](https://huggingface.co/cetiennec) 🤗🤖 [J'enseigne](/fr/teaching/) la robotique, l'automatique et l'apprentissage par renforcement à [CentraleSupélec](/fr/teaching/centralesupelec/) et à l'[ECE](/fr/teaching/ece/). 

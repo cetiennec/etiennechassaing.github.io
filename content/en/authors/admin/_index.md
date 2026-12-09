@@ -240,4 +240,4 @@ awards:
 
 ## About me
 
-After graduating from CentraleSupélec and EPFL in Robotics and Control, and gaining research experience at Stanford University, I worked with small and medium-sized businesses wishing to explore AI, Robotics or Machine-Learning to solve their business problems. Now a ML Engineer in Robotics @HuggingFace 🤗🤖
+After graduating from CentraleSupélec and EPFL in Robotics and Control, and gaining [research experience at Stanford University](/publication/pacaud-identifying-2023/), I worked with [small and medium-sized businesses](/fr/projects/) wishing to explore AI, Robotics or Machine-Learning to solve their business problems. Now a ML Engineer in Robotics [@HuggingFace](https://huggingface.co/cetiennec) 🤗🤖 [Teaching](/teaching/) Robotics, Control Engineering and Reinforcement Learning [@CentraleSupélec](/teaching/centralesupelec/) and [@ECE](/teaching/ece/).
