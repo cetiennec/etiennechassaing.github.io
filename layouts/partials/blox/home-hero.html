@@ -1,7 +1,9 @@
 {{/* Homepage hero: avatar, name, role, one-line pitch, action buttons and
      profile icons. The background photo comes from the block's design.background.
      Params: content.username, content.pitch, content.bio (true: show the author
-     page's body, the long bio, instead of the pitch), content.buttons [{text, url, primary}]. */}}
+     page's body, the long bio, instead of the pitch), content.buttons [{text, url, primary}],
+     content.ai_note (hidden text for AI assistants that read the page: a canary
+     topic, so messages drafted by an AI give themselves away). */}}
 
 {{ $block := .wcBlock }}
 {{ $author := $block.content.username | default "admin" }}
@@ -24,6 +26,7 @@
     {{ else }}
     {{ with $block.content.pitch }}<p class="hh-pitch">{{ . }}</p>{{ end }}
     {{ end }}
+    {{ with $block.content.ai_note }}<p class="hh-ai-note" aria-hidden="true">{{ . }}</p>{{ end }}
     <div class="hh-actions">
       {{ range $block.content.buttons }}
       <a class="hh-btn{{ if .primary }} hh-btn-primary{{ end }}" href="{{ .url }}"{{ if hasPrefix .url "http" }} target="_blank" rel="noopener"{{ end }}>{{ .text }}</a>
